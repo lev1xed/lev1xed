@@ -50,6 +50,6 @@
   <rect x="318" y="63" width="94" height="26" rx="6" fill="#27272B" stroke="#3F3F46"/>
   <text x="365" y="80" fill="#D4D4D8" font-family="Segoe UI, -apple-system, sans-serif" font-size="12" font-weight="600" text-anchor="middle">HorusOS</text>
 
-  <text x="206" y="121" fill="#A1A1AA" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="400">Создатель HorusOS · Оптимизация Windows 11 и бесплатные утилиты</text>
+  <text x="206" y="121" fill="#A1A1AA" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="400">Creator of HorusOS · Windows 11 Optimization &amp; Free Utilities</text>
   <text x="206" y="148" fill="#71717A" font-family="Consolas, monospace" font-size="13">Low latency · Minimal processes · C++ / C# / WinAPI</text>
 </svg>
