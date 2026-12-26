@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="lev1x — Creator of HorusOS" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="lev1x — Creator of HorusOS" width="100%" />
 </p>
 
 <p align="center">
