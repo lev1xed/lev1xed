@@ -13,20 +13,14 @@
 
 ---
 
-### О HorusOS
+### About HorusOS
 
-Я — **lev1x**, создатель **HorusOS** — оптимизированной сборки на базе **Windows 11 25H2**.
+I'm **lev1x**, the creator of **HorusOS** — a performance-focused **Windows 11 25H2** optimization suite built for low latency and stability.
 
-- **Минимум фоновых процессов и задержек** — без телеметрии, мусора и системного энергосбережения.
-- **Полная обратимость** — все компоненты (Defender, VBS, Обновления, Wi-Fi, Bluetooth, принтеры, Store) включаются и отключаются в **HOS Manager** в один клик.
-- **Готовность к играм и FACEIT** — настройка MMCSS / MSI Mode, профиль `lev1x.nip`, проверка и фиксы FACEIT прямо в менеджере.
-- **Собственные утилиты** — лёгкий кастомный диспетчер задач на C++, минималистичный `winver` и единый установщик `HorusOS-Setup`.
-
----
-
-### Что будет на этом GitHub
-
-Здесь я публикую **бесплатные полезные программы и утилиты для Windows** — быстрые, минималистичные, без телеметрии и лишней нагрузки на систему.
+- **Minimal background processes** — telemetry, bloat, and system power-saving features disabled out of the box.
+- **Fully reversible** — every component (Defender, VBS, Windows Update, Wi-Fi, Bluetooth, Printers, Store) can be toggled anytime in **HOS Manager**.
+- **Gaming & FACEIT ready** — MMCSS / MSI Mode tuning, `lev1x.nip` NVIDIA profile, and built-in FACEIT checks & one-click fixes.
+- **Custom native tools** — lightweight C++ Task Manager, minimalist `winver`, and a standalone `HorusOS-Setup` installer.
 
 <p align="left">
   <img src="https://img.shields.io/badge/C++-1F1F23?style=flat-square&logo=cplusplus&logoColor=E4E4E7" alt="C++" />
@@ -37,7 +31,7 @@
 
 ---
 
-### Связь и проект
+### Links
 
-- **Discord-сервер (поддержка, новости, покупка HorusOS):** [discord.gg/XjUXzeeyZ8](https://discord.gg/XjUXzeeyZ8)
-- **Telegram-канал:** [t.me/lev1xtweaking](https://t.me/lev1xtweaking)
+- **Discord (support, releases & HorusOS):** [discord.gg/XjUXzeeyZ8](https://discord.gg/XjUXzeeyZ8)
+- **Telegram:** [t.me/lev1xtweaking](https://t.me/lev1xtweaking)
