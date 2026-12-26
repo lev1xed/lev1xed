@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="55%" stop-color="#1B1B1E"/>
+      <stop offset="100%" stop-color="#141416"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="150" cy="100" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeTop" x1="88" y1="54" x2="144" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6E6EA"/>
+      <stop offset="100%" stop-color="#9A9AA4"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="88" y1="74" x2="116" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#52525B"/>
+      <stop offset="100%" stop-color="#27272A"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="116" y1="74" x2="148" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A3A42"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="199" rx="14" fill="url(#bg)" stroke="#2E2E33"/>
+  <rect x="0" y="0" width="900" height="200" rx="14" fill="url(#glow)"/>
+
+  <!-- Subtle minimal grid accent on right -->
+  <g opacity="0.06" stroke="#FFFFFF" stroke-width="1">
+    <line x1="680" y1="0" x2="680" y2="200"/>
+    <line x1="740" y1="0" x2="740" y2="200"/>
+    <line x1="800" y1="0" x2="800" y2="200"/>
+    <line x1="860" y1="0" x2="860" y2="200"/>
+    <line x1="640" y1="50" x2="900" y2="50"/>
+    <line x1="640" y1="100" x2="900" y2="100"/>
+    <line x1="640" y1="150" x2="900" y2="150"/>
+  </g>
+
+  <!-- Minimalist HorusOS geometric cube emblem -->
+  <g transform="translate(68, 46)">
+    <polygon points="52,6 98,32 52,58 6,32" fill="url(#cubeTop)" stroke="#E4E4E7" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="6,32 52,58 52,108 6,82" fill="url(#cubeLeft)" stroke="#52525B" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="98,32 52,58 52,108 98,82" fill="url(#cubeRight)" stroke="#3F3F46" stroke-width="1.2" stroke-linejoin="round"/>
+    <text x="29" y="58" fill="#E4E4E7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2" transform="skewY(28)">HOS</text>
+  </g>
+
+  <!-- Main Title & Tagline -->
+  <text x="206" y="88" fill="#F4F4F5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">lev1x</text>
+  <rect x="318" y="63" width="94" height="26" rx="6" fill="#27272B" stroke="#3F3F46"/>
+  <text x="365" y="80" fill="#D4D4D8" font-family="Segoe UI, -apple-system, sans-serif" font-size="12" font-weight="600" text-anchor="middle">HorusOS</text>
+
+  <text x="206" y="121" fill="#A1A1AA" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="400">Создатель HorusOS · Оптимизация Windows 11 и бесплатные утилиты</text>
+  <text x="206" y="148" fill="#71717A" font-family="Consolas, monospace" font-size="13">Low latency · Minimal processes · C++ / C# / WinAPI</text>
+</svg>
